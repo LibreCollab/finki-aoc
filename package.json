@@ -38,7 +38,7 @@
     "@adonisjs/tsconfig": "^1.4.0",
     "@japa/api-client": "^3.1.0",
     "@japa/assert": "^4.0.1",
-    "@japa/plugin-adonisjs": "^4.0.0",
+    "@japa/plugin-adonisjs": "^5.2.0",
     "@japa/runner": "^4.2.0",
     "@swc/core": "1.11.24",
     "@types/luxon": "^3.7.1",
@@ -51,10 +51,10 @@
     "typescript": "~5.8"
   },
   "dependencies": {
-    "@adonisjs/core": "^6.18.0",
-    "@adonisjs/cors": "^2.2.1",
-    "@adonisjs/limiter": "^2.4.0",
-    "@adonisjs/lucid": "^21.6.1",
+    "@adonisjs/core": "^7.7.2",
+    "@adonisjs/cors": "^3.0.1",
+    "@adonisjs/limiter": "^3.1.0",
+    "@adonisjs/lucid": "^22.5.1",
     "@vinejs/vine": "^3.0.1",
     "better-sqlite3": "^12.5.0",
     "luxon": "^3.7.2",
